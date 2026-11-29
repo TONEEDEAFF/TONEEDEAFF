@@ -31,7 +31,12 @@
   <b>━━━━━━━━━━━━ ◈ ━━━━━━━━━━━━</b>
 </p>
 
+<p align="center">
+<sub align="center">[ 10/15/26 , i love my sweet boy <3 ]<sub>
 
+<p align="center">
+<sub align="center">MDD,GAD,PTSD IWC AT ALL TIMES<sub>
+  
  <table border="0" align="center">
     <tr align="center"></tr>
       <th>
