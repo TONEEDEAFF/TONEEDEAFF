@@ -6,7 +6,8 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2be7a1b0-8b0d-47a2-8f74-c0eb35765b74" />
+<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/d85dd908-2d50-4cd0-9620-03cb73107101" />
+
 
 <!-- TYPING ANIMATION -->
 <p align="center">
@@ -43,5 +44,4 @@
 <img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
 <br>
 
- <img width="562" height="240" alt="08021" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
 
