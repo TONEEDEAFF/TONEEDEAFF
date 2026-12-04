@@ -44,4 +44,6 @@
 <img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
 <br>
 
+<p align="center">
+<sub align="center">GIFS MADE/TAKEN BY ME!<sub>
 
