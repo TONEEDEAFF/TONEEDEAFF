@@ -17,7 +17,7 @@
 <sub align="center">[ DEAFFTONE ]<sub>
 
 <p align="center">
-  <sup>HE HIM // 17 // GHOST C-LINK</sup>
+  <sup>HE HIM // 17 // KICK IRL C-LINK</sup>
 </p>
 
 <p align="center">
@@ -40,5 +40,8 @@
  <table border="0" align="center">
     <tr align="center"></tr>
       <th>
-<img width="500" src="https://github.com/user-attachments/assets/c1d4bb39-0585-4d0a-bc41-8c537e5af9d7"><br>
+<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
+<br>
+
+ <img width="562" height="240" alt="08021" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
 
