@@ -6,7 +6,8 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/d85dd908-2d50-4cd0-9620-03cb73107101" />
+<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/142f10ac-dafc-443c-ae25-8d2ba1e12097" />
+
 
 
 <!-- TYPING ANIMATION -->
@@ -18,13 +19,13 @@
 <sub align="center">[ DEAFFTONE ]<sub>
 
 <p align="center">
-  <sup>HE HIM // 17 // KICK IRL C-LINK</sup>
+  <sup>HE HIM // 17 // GHOST IRL C-LINK</sup>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-white?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/CLASSIFICATION-PERSONAL-grey?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-white?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/CURRENT-GHOST COD-white?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/2ND-KICK COD-grey?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/STATUS-SEMI ONLINE-white?style=flat-square&labelColor=181818">
 </p>
 
 
@@ -33,7 +34,7 @@
 </p>
 
 <p align="center">
-<sub align="center">[ 10/15/26 , i love my sweet boy <3 ]<sub>
+<sub align="center">[ 10/15/26 , i love my lad ohmg !!! ]<sub>
 
 <p align="center">
 <sub align="center">MDD,GAD,PTSD IWC AT ALL TIMES<sub>
@@ -41,9 +42,8 @@
  <table border="0" align="center">
     <tr align="center"></tr>
       <th>
-<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/1417f76b-227b-4657-986c-394503fb41a8" />
+<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/fb198a69-fc91-485f-9362-a04696fda210" />
 <br>
 
-<p align="center">
-<sub align="center">GIFS MADE/TAKEN BY ME!<sub>
+
 
