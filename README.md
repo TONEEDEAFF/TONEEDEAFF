@@ -6,7 +6,7 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/142f10ac-dafc-443c-ae25-8d2ba1e12097" />
+<img width="300" height="300" alt="Demo" src="https://github.com/user-attachments/assets/142f10ac-dafc-443c-ae25-8d2ba1e12097" />
 
 
 
@@ -42,7 +42,7 @@
  <table border="0" align="center">
     <tr align="center"></tr>
       <th>
-<img width="562" height="240" alt="Demo" src="https://github.com/user-attachments/assets/fb198a69-fc91-485f-9362-a04696fda210" />
+<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/fb198a69-fc91-485f-9362-a04696fda210" />
 <br>
 
 
