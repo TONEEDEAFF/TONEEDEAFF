@@ -19,7 +19,7 @@
 <sub align="center">[ DEAFFTONE ]<sub>
 
 <p align="center">
-  <sup>HE HIM // 17 // GHOST IRL C-LINK</sup>
+  <sup>HE HIM // 17 // OMEGA and DOC c-link</sup>
 </p>
 
 <p align="center">
