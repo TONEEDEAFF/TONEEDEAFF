@@ -19,12 +19,12 @@
 <sub align="center">[ DEAFFTONE ]<sub>
 
 <p align="center">
-  <sup>HE HIM // 17 // OMEGA and DOC c-link</sup>
+  <sup>HE HIM // 17 // URIEL MAIN and Roathe c-link</sup>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CURRENT-Omega-white?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/2ND-Doc Du Fresne-grey?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/CURRENT-URIEL-white?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/2ND-ROATHE-grey?style=flat-square&labelColor=181818">
   <img src="https://img.shields.io/badge/STATUS-SEMI ONLINE-white?style=flat-square&labelColor=181818">
 </p>
 
