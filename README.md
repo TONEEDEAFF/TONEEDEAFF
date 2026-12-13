@@ -7,14 +7,14 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="300" height="300" alt="Demo" src="https://github.com/user-attachments/assets/c9addc64-cbf9-48b0-a5e3-5c18d023da94" />
+<img width="400" height="400" alt="Demo" src="https://github.com/user-attachments/assets/7bedfa12-4306-4f5d-aae9-604df9ece657" />
 
 
 
 <!-- TYPING ANIMATION -->
 <p align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4964&pause=1000&color=C97DF7&center=true&vCenter=true&width=435&lines=They+will+all+taste+oblivion!;Which+tastes+just+like+Red+Bull;...which+is+disgusting." alt="Typing SVG" /></a>
-
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8A0C0C&center=true&vCenter=true&width=435&height=53&lines=RAZUL-TARAT+KANUMMU.;Veh+Karis" alt="Typing SVG" /></a>
+  
 <p align="center">
 <sub align="center">[ DEAFFTONE ]<sub>
 
@@ -41,12 +41,8 @@
   
  <table border="0" align="center">
     <tr align="center"></tr>
-      <th>
-<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/56e31ac6-0323-4c04-b090-ebd3bdbb3d43" />
-<br>
 
----------------------------------
-<p align="center">
-<a href="https://loveandwarfare.straw.page/" target="_blank">me n my bf bc i love him</a>
+<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/976ac227-962c-40d3-887d-99b2fc9bd9d9" />
+<br>
 
 
