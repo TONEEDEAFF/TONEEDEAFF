@@ -30,6 +30,24 @@
 
 
 <p align="center">
+  <b>━━━━━ <sup>click images below for links</sup> ━━━━━━</b>
+</p>
+
+<a href="https://ghosteddogs.carrd.co/#">
+  <img src="https://github.com/user-attachments/assets/d7b3cfa0-e3bc-44f0-8754-2f34ddf94a79" alt="CARRD" width="100">
+</a> 
+
+<a href="https://trenchghost.straw.page/">
+  <img src="https://github.com/user-attachments/assets/0365c357-26db-4a9c-b2d2-59f5616535e5" alt="STRAW" width="140">
+</a>
+
+<a href="https://huntingdogs.atabook.org/">
+  <img src="https://github.com/user-attachments/assets/d240f47c-377c-4b55-b39c-0fce90bbb917" alt="ATA" width="140">
+</a>
+
+
+
+<p align="center">
   <b>━━━━━━━━━━━━ ◈ ━━━━━━━━━━━━</b>
 </p>
 
