@@ -7,24 +7,24 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="400" height="400" alt="Demo" src="https://github.com/user-attachments/assets/7bedfa12-4306-4f5d-aae9-604df9ece657" />
+<img width="400" height="400" alt="Demo" src="https://github.com/user-attachments/assets/250add30-6cca-4c70-a4fb-e1e74b5f1258" />
 
 
 
 <!-- TYPING ANIMATION -->
 <p align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8A0C0C&center=true&vCenter=true&width=435&height=53&lines=RAZUL-TARAT+KANUMMU.;Veh+Karis" alt="Typing SVG" /></a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8A0C0C&center=true&vCenter=true&width=435&height=53&lines=THE+MOON;HAUNTS+YOU" alt="Typing SVG" /></a>
   
 <p align="center">
 <sub align="center">[ DEAFFTONE ]<sub>
 
 <p align="center">
-  <sup>HE HIM // 17 // URIEL MAIN and Roathe c-link</sup>
+  <sup>HE HIM // 17 // Moonknight(plural)c-link </sup>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CURRENT-URIEL-white?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/2ND-ROATHE-grey?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/CURRENT-MOONKNIGHT-white?style=flat-square&labelColor=181818">
+  <img src="https://img.shields.io/badge/2ND-ILY DOCTOR DOOM-grey?style=flat-square&labelColor=181818">
   <img src="https://img.shields.io/badge/STATUS-SEMI ONLINE-white?style=flat-square&labelColor=181818">
 </p>
 
@@ -34,15 +34,15 @@
 </p>
 
 <a href="https://ghosteddogs.carrd.co/#">
-  <img src="https://github.com/user-attachments/assets/d7b3cfa0-e3bc-44f0-8754-2f34ddf94a79" alt="CARRD" width="100">
+  <img src="https://github.com/user-attachments/assets/f584c79e-14d9-457e-95e9-be7410a9cfbd" alt="CARRD" width="100">
 </a> 
 
 <a href="https://trenchghost.straw.page/">
-  <img src="https://github.com/user-attachments/assets/0365c357-26db-4a9c-b2d2-59f5616535e5" alt="STRAW" width="140">
+  <img src="https://github.com/user-attachments/assets/14b68750-ec91-4d28-95b3-4afa34464fbd" alt="STRAW" width="140">
 </a>
 
 <a href="https://huntingdogs.atabook.org/">
-  <img src="https://github.com/user-attachments/assets/d240f47c-377c-4b55-b39c-0fce90bbb917" alt="ATA" width="140">
+  <img src="https://github.com/user-attachments/assets/131c7b3a-6276-4dc0-9283-f6299d270ba8" alt="ATA" width="140">
 </a>
 
 
@@ -60,7 +60,7 @@
  <table border="0" align="center">
     <tr align="center"></tr>
 
-<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/976ac227-962c-40d3-887d-99b2fc9bd9d9" />
+<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/05dbb7e9-4f3f-4b83-af19-8787b0a2c303" />
 <br>
 
 
