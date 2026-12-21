@@ -7,7 +7,7 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="400" height="400" alt="Demo" src="https://github.com/user-attachments/assets/70db75df-94c6-4a13-9c2d-c7b2e4470d9b" />
+<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/70db75df-94c6-4a13-9c2d-c7b2e4470d9b" />
 
 
 <!-- TYPING ANIMATION -->
@@ -43,7 +43,7 @@
  <table border="0" align="center">
     <tr align="center"></tr>
 
-<img width="500" height="300" alt="Demo" src="https://github.com/user-attachments/assets/d5d8ab7b-b764-4c28-8f24-c9c9b0f59a55" />
+<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/d5d8ab7b-b764-4c28-8f24-c9c9b0f59a55" />
 <br>
 
 
