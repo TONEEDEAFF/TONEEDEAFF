@@ -15,9 +15,8 @@
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Plaster&pause=1000&color=F77A24&center=true&vCenter=true&width=435&lines=HELLHOUND" alt="Typing SVG" /></a>
   
 <p align="center">
-<sub align="center">[ DEAFFTONE ]
 
-$${\color{#E38B17}DEAFTONEDD}$$
+<$${\color{#E38B17}[DEAFTONEDD]}$$>
 
   
 <p align="center">
