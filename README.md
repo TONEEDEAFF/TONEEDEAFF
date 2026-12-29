@@ -16,7 +16,7 @@
   
 <p align="center">
 
-<$${\color{#E38B17}[DEAFTONEDD]}$$>
+<sub> $${\color{#E38B17}[DEAFTONEDD]}$$ <sub>
 
   
 <p align="center">
