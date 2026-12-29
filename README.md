@@ -17,7 +17,7 @@
 <p align="center">
 <sub align="center">[ DEAFFTONE ]
 
-$${\color{#1589F0}Custom \space Blue \space Text}$$
+$${\color{#E38B17}DEAFTONEDD}$$
 
   
 <p align="center">
