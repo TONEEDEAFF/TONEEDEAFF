@@ -20,27 +20,25 @@
 
   
 <p align="center">
-<sub> $${\color{#E3A917}[HE/HIM]}$$ <sub> <sub> $${\color{#E3C117}[17]}$$ <sub>
+<sub> $${\color{#E3A917}[HE/HIM}$$ <sub> <sub> $${\color{#E3C117}17]}$$ <sub>
 
 <sub> $${\color{#E3CB17}COIL}$$ <sub> <sub> $${\color{#D5E317}COPINGLINK}$$ <sub> <sub> $${\color{#A9E317}N}$$ <sub> <sub> $${\color{#84E317}IRL}$$ <sub>
 
 
 <p align="center">
+<sub> $${\color{#E3A917}[10/}$$ <sub> <sub> $${\color{#E3C117}15/}$$ <sub> <sub> $${\color{#E3A917}26]}$$ <sub> <sub> $${\color{#E3A917}AWWW}$$ <sub> <sub> $${\color{#E3C117}my}$$ <sub> <sub> $${\color{#E3A917}moon}$$ <sub> <sub> $${\color{#E3C117}my}$$ <sub> <sub> $${\color{#E3A917}man}$$ <sub> <sub> $${\color{#E3C117}!!!}$$ <sub>
+
+
+---
 
 <p align="center">
-  <b> $${\color{#E39517}-------------------------}$$ </b>
-</p>
 
-<p align="center">
-<sub align="center">[ 10/15/26 ,  aww my moon my man ilysm ]<sub>
-
-<p align="center">
-<sub align="center">MDD,GAD,PTSD IWC AT ALL TIMES<sub>
+<sub> $${\color{#E39517}[MDD}$$ <sub> <sub> $${\color{#E3BE17}PTSD}$$ <sub> <sub> $${\color{#E0E317}[GAD}$$ <sub> <sub> $${\color{#A2E317}IWC}$$ <sub>
   
  <table border="0" align="center">
     <tr align="center"></tr>
 
-<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/d5d8ab7b-b764-4c28-8f24-c9c9b0f59a55" />
+<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/cc905bca-bf09-49ed-a32d-1db21531931d" />
 <br>
 
-
+^ drawn by rory ty rory
