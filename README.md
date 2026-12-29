@@ -20,20 +20,15 @@
 
   
 <p align="center">
-  <sup>HE HIM // 17 // coil c-link and irl </sup>
-</p>
+<sub> $${\color{#E3A917}[HE/HIM]}$$ <sub> <sub> $${\color{#E3C117}[17]}$$ <sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CURRENT-COIL-white?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/2ND-PHIGHTING-grey?style=flat-square&labelColor=181818">
-  <img src="https://img.shields.io/badge/STATUS-SEMI ONLINE-white?style=flat-square&labelColor=181818">
-</p>
+<sub> $${\color{#E3CB17}COIL}$$ <sub> <sub> $${\color{#D5E317}COPINGLINK}$$ <sub> <sub> $${\color{#A9E317}N}$$ <sub> <sub> $${\color{#84E317}IRL}$$ <sub>
 
 
 <p align="center">
 
 <p align="center">
-  <b>━━━━━━━━━━━━ ◈ ━━━━━━━━━━━━</b>
+  <b> $${\color{#E39517}-------------------------}$$ </b>
 </p>
 
 <p align="center">
