@@ -7,16 +7,19 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/70db75df-94c6-4a13-9c2d-c7b2e4470d9b" />
+<img width="500" height="400" alt="Demo" src="https://github.com/user-attachments/assets/69c33f40-1959-4dde-b11a-46653a0163ed" />
 
 
 <!-- TYPING ANIMATION -->
 <p align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=8A0C0C&center=true&vCenter=true&width=435&height=53&lines=COME+AT+ME;LOSER" alt="Typing SVG" /></a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Plaster&pause=1000&color=F77A24&center=true&vCenter=true&width=435&lines=HELLHOUND" alt="Typing SVG" /></a>
   
 <p align="center">
-<sub align="center">[ DEAFFTONE ]<sub>
+<sub align="center">[ DEAFFTONE ]
 
+$${\color{red}Red}$$
+
+  
 <p align="center">
   <sup>HE HIM // 17 // coil c-link and irl </sup>
 </p>
