@@ -3,6 +3,8 @@
 <!--                 TACTICAL PROFILE                      -->
 <!-- ===================================================== -->
 
+cod fandom iwcuf or dni yall gen weirdos
+
 <!-- HEADER BANNER -->
 <table border="0" align="center">
   <tr align="center"></tr>
