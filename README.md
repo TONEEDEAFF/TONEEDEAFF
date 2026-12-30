@@ -3,7 +3,7 @@
 <!--                 TACTICAL PROFILE                      -->
 <!-- ===================================================== -->
 
-cod fandom iwcuf or dni yall gen weirdos
+cod fandom iwcuf or dni yall gen weirdos esp simon riley yume's like pls probs dni!
 
 <!-- HEADER BANNER -->
 <table border="0" align="center">
